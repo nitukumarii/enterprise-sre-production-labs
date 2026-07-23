@@ -16,7 +16,7 @@
 
 **Domain:** Financial Services / Investment Platform
 
-Fidelity provides online investment services where customers access:
+Company  provides online investment services where customers access:
 
 - Portfolio information
 - Account balances
