@@ -12,7 +12,7 @@
 
 # Company Background
 
-## Company: Fidelity Investments (Training Scenario)
+## Company: XYZF (Training Scenario)
 
 **Domain:** Financial Services / Investment Platform
 
